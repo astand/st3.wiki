@@ -11,4 +11,4 @@ in HW it consists of:
  
 It can provide navigation information over SMS, GPRS TCP/IP connection.
 
-_**PS Project cannot be built in IDE, cause there are a bunch of sources that placed as linked resource.**_ :-(
+_**Project cannot be built in IDE, cause there are a bunch of source files that links as outer resources and have not included in repo.**_
