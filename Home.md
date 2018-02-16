@@ -1,6 +1,6 @@
 Welcome to the st3 wiki!
 
-st3 is a board for performing GPS Tracking functions.
+st3 is an electronic device for performing GPS Tracking functions.
 
 in HW it consists of:
 
