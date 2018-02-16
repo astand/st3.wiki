@@ -1,0 +1,12 @@
+Welcome to the st3 wiki!
+
+st3 is a board for performing GPS Tracking functions.
+
+in HW it consists of:
+
+* Stm32f401RB MCU
+* GSM 2G Modem - Quectel M66
+* GPS Module - Quectel L70
+* SPI Flash
+ 
+It can provide navigation information over SMS, GPRS TCP/IP connection.
