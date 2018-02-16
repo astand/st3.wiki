@@ -10,3 +10,5 @@ in HW it consists of:
 * SPI Flash
  
 It can provide navigation information over SMS, GPRS TCP/IP connection.
+
+PS Project cannot be build in IDE, cause there are a bunch of sources that placed as linked resource. :-(
