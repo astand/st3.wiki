@@ -11,4 +11,6 @@ in HW it consists of:
  
 It can provide navigation information over SMS, GPRS TCP/IP connection.
 
+The bootlaoder function is presented in the app. The firmware can be updated via GPRS data connection.
+
 _**Project cannot be built in IDE, cause there are a bunch of source files that links as outer resources and have not included in repo.**_
